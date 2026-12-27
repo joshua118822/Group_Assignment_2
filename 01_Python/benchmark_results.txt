@@ -1,0 +1,22 @@
+SKEL4673 / SEEL4673 Project 2 - Python 128-Point FFT Benchmark Summary
+======================================================================
+Input file          : C:\Users\joshu\Downloads\UTM\2627-1\DSP Arch\GA2\FFT_Python\sine_wave_10MHz_128.dat
+Number of samples   : 128
+Assumed Fs          : 128.0 MHz (matches starter FFT_128.py; df = 1.0 MHz/bin)
+Note on frequency   : Input contains 5 cycles in 128 samples -> 5.0 MHz at Fs=128 MHz
+                      (equivalent to 10.0 MHz if Fs = 256 MHz).
+Noise added         : None (clean input for deterministic HLS comparison)
+
+Execution Time (single run of np.fft.fft, 128-point):
+  Seconds                       : 0.000085000 s
+  Milliseconds                  : 0.085000 ms
+  Microseconds                  : 85.000 us
+
+Spectral Peaks:
+  Positive freq peak  : bin   5 (5.0 MHz at Fs=128 MHz), |X[5]| = 63.999999, val = +0.000000 -63.999999j
+  Negative freq peak  : bin 123, |X[123]| = 63.999999, val = -0.000000 +63.999999j
+
+Generated Files:
+  Golden FFT output   : C:\Users\joshu\Downloads\UTM\2627-1\DSP Arch\GA2\01_Python\out.gold_N128.dat
+  Time-domain plot    : C:\Users\joshu\Downloads\UTM\2627-1\DSP Arch\GA2\01_Python\plots\time_domain_signal.png
+  Magnitude plot      : C:\Users\joshu\Downloads\UTM\2627-1\DSP Arch\GA2\01_Python\plots\python_magnitude_spectrum.png
