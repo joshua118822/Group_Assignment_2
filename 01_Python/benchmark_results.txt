@@ -8,9 +8,14 @@ Note on frequency   : Input contains 5 cycles in 128 samples -> 5.0 MHz at Fs=12
 Noise added         : None (clean input for deterministic HLS comparison)
 
 Execution Time (single run of np.fft.fft, 128-point):
-  Seconds                       : 0.000085000 s
-  Milliseconds                  : 0.085000 ms
-  Microseconds                  : 85.000 us
+  Seconds                       : 0.000114800 s
+  Milliseconds                  : 0.114800 ms
+  Microseconds                  : 114.800 us
+
+Execution Time (average of 20000 runs of np.fft.fft, 200 warmup):
+  Seconds                       : 0.000011792 s
+  Milliseconds                  : 0.011792 ms
+  Microseconds                  : 11.792 us
 
 Spectral Peaks:
   Positive freq peak  : bin   5 (5.0 MHz at Fs=128 MHz), |X[5]| = 63.999999, val = +0.000000 -63.999999j
